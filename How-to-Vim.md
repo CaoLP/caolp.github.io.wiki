@@ -1,4 +1,4 @@
-.vimrc from :
+.vimrc from : https://github.com/trungdq88/dotfiles/ \n
 formatcode : using visual to select code then press `=`
 `zo` : open a collapse 
 `zR` : open all collapse
